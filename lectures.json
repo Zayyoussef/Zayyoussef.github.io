@@ -1,0 +1,10 @@
+{
+  "site": "قوات النيك السريع🔥🖤",
+  "updated": "2026-12-20",
+  "lectures": [
+    {"id":"histology-male-genital","ar":"الجهاز التناسلي الذكري","en":"The Male Genital System","num":"Histology 217 · Lecture 1+2","topics":17,"url":"https://zayyoussef.github.io/histology-male-genital/"},
+    {"id":"female-genital-system","ar":"الجهاز التناسلي الأنثوي","en":"Female Genital System","num":"Histology 229–238","topics":10,"url":"https://zayyoussef.github.io/female-genital-system/"},
+    {"id":"sexual-transmitted-disease-i","ar":"الأمراض المنقولة جنسيًا — الجزء الأول","en":"Sexual Transmitted Diseases I","num":"Micro 297–301","topics":9,"url":"https://zayyoussef.github.io/sexual-transmitted-disease-i/"},
+    {"id":"non-sexual-female-genital-system-disease","ar":"أمراض الجهاز التناسلي الأنثوي غير المنقولة جنسيًا","en":"Non-sexual Female Genital Diseases","num":"Micro · Female genital","topics":9,"url":"https://zayyoussef.github.io/non-sexual-female-genital-system-disease/"}
+  ]
+}
